@@ -1,0 +1,57 @@
+# Environment Variables
+.env
+
+# Database Files
+*.db
+delivery_system.db
+delivery_system_backup_*.db
+
+# Python Cache and Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+re
+
+# Backup Files
+*.bak
+
+# Build and Distribution
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Dump Directory (if contains sensitive data)
+dump/
+
+# Static Files (if auto-generated)
+static/uploads/
+static/cache/
